@@ -29,7 +29,7 @@ Hello! I work on accessible education, AI-assisted tools, publishing, Indic lang
 > 🔄 This section is refreshed automatically from **public GitHub repositories** using GitHub Actions. Private repositories and unpublished projects are excluded.
 
 <!-- AUTO-DASHBOARD:START -->
-**Public original repositories:** 128  ·  **Updated (UTC):** 2026-12-05 10:53
+**Public original repositories:** 128  ·  **Updated (UTC):** 2026-12-06 10:32
 
 ### Featured projects
 | Project | Description |
@@ -46,7 +46,8 @@ Hello! I work on accessible education, AI-assisted tools, publishing, Indic lang
 ### Recently active repositories
 | Repository | Language | Last push (UTC) |
 | --- | --- | --- |
-| [allnews](https://github.com/ajaysingh132/allnews) | TypeScript | 2026-12-05 |
+| [allnews](https://github.com/ajaysingh132/allnews) | TypeScript | 2026-12-06 |
+| [The-proposed-Nomadic-and-Denotified-Communities-Cooperative-Bill-2026](https://github.com/ajaysingh132/The-proposed-Nomadic-and-Denotified-Communities-Cooperative-Bill-2026) | HTML | 2026-12-05 |
 | [Global-Modern-Art-Gallery-](https://github.com/ajaysingh132/Global-Modern-Art-Gallery-) | PLpgSQL | 2026-11-28 |
 | [GBSB-AI-Media-Studiosut](https://github.com/ajaysingh132/GBSB-AI-Media-Studiosut) | JavaScript | 2026-11-23 |
 | [New999](https://github.com/ajaysingh132/New999) | HTML | 2026-11-21 |
@@ -60,7 +61,6 @@ Hello! I work on accessible education, AI-assisted tools, publishing, Indic lang
 | [GBSBFORYOU-LIVE-Control-Dashboard](https://github.com/ajaysingh132/GBSBFORYOU-LIVE-Control-Dashboard) | HTML | 2026-10-25 |
 | [gbsbforyou-constitution](https://github.com/ajaysingh132/gbsbforyou-constitution) | HTML | 2026-10-23 |
 | [Samadhi-NST-gbsbforyou-gbsbforyou-](https://github.com/ajaysingh132/Samadhi-NST-gbsbforyou-gbsbforyou-) | HTML | 2026-10-23 |
-| [gbsbforyou-research-](https://github.com/ajaysingh132/gbsbforyou-research-) | — | 2026-10-22 |
 
 [Browse all public repositories](https://github.com/ajaysingh132?tab=repositories)
 <!-- AUTO-DASHBOARD:END -->
