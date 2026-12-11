@@ -29,7 +29,7 @@ Hello! I work on accessible education, AI-assisted tools, publishing, Indic lang
 > 🔄 This section is refreshed automatically from **public GitHub repositories** using GitHub Actions. Private repositories and unpublished projects are excluded.
 
 <!-- AUTO-DASHBOARD:START -->
-**Public original repositories:** 130  ·  **Updated (UTC):** 2026-12-10 16:57
+**Public original repositories:** 130  ·  **Updated (UTC):** 2026-12-11 18:21
 
 ### Featured projects
 | Project | Description |
@@ -46,7 +46,7 @@ Hello! I work on accessible education, AI-assisted tools, publishing, Indic lang
 ### Recently active repositories
 | Repository | Language | Last push (UTC) |
 | --- | --- | --- |
-| [allnews](https://github.com/ajaysingh132/allnews) | TypeScript | 2026-12-10 |
+| [allnews](https://github.com/ajaysingh132/allnews) | TypeScript | 2026-12-11 |
 | [ajaysingh-gbsbbook](https://github.com/ajaysingh132/ajaysingh-gbsbbook) | — | 2026-12-07 |
 | [ajaysingh-gbsbbooks](https://github.com/ajaysingh132/ajaysingh-gbsbbooks) | — | 2026-12-07 |
 | [The-proposed-Nomadic-and-Denotified-Communities-Cooperative-Bill-2026](https://github.com/ajaysingh132/The-proposed-Nomadic-and-Denotified-Communities-Cooperative-Bill-2026) | HTML | 2026-12-05 |
