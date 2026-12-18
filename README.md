@@ -29,7 +29,7 @@ Hello! I work on accessible education, AI-assisted tools, publishing, Indic lang
 > 🔄 This section is refreshed automatically from **public GitHub repositories** using GitHub Actions. Private repositories and unpublished projects are excluded.
 
 <!-- AUTO-DASHBOARD:START -->
-**Public original repositories:** 130  ·  **Updated (UTC):** 2026-12-17 08:35
+**Public original repositories:** 133  ·  **Updated (UTC):** 2026-12-18 08:27
 
 ### Featured projects
 | Project | Description |
@@ -46,7 +46,10 @@ Hello! I work on accessible education, AI-assisted tools, publishing, Indic lang
 ### Recently active repositories
 | Repository | Language | Last push (UTC) |
 | --- | --- | --- |
-| [allnews](https://github.com/ajaysingh132/allnews) | TypeScript | 2026-12-17 |
+| [Tailor-pro360shop](https://github.com/ajaysingh132/Tailor-pro360shop) | HTML | 2026-12-18 |
+| [allnews](https://github.com/ajaysingh132/allnews) | TypeScript | 2026-12-18 |
+| [tailorpro360](https://github.com/ajaysingh132/tailorpro360) | HTML | 2026-12-17 |
+| [Tailor-pro360](https://github.com/ajaysingh132/Tailor-pro360) | HTML | 2026-12-17 |
 | [ajaysingh-gbsbbook](https://github.com/ajaysingh132/ajaysingh-gbsbbook) | — | 2026-12-07 |
 | [ajaysingh-gbsbbooks](https://github.com/ajaysingh132/ajaysingh-gbsbbooks) | — | 2026-12-07 |
 | [The-proposed-Nomadic-and-Denotified-Communities-Cooperative-Bill-2026](https://github.com/ajaysingh132/The-proposed-Nomadic-and-Denotified-Communities-Cooperative-Bill-2026) | HTML | 2026-12-05 |
@@ -58,9 +61,6 @@ Hello! I work on accessible education, AI-assisted tools, publishing, Indic lang
 | [banjara-census-mission](https://github.com/ajaysingh132/banjara-census-mission) | HTML | 2026-11-04 |
 | [gbsbforyou-publications](https://github.com/ajaysingh132/gbsbforyou-publications) | JavaScript | 2026-11-04 |
 | [GBSBFORYOU-Digital-Gurukul-](https://github.com/ajaysingh132/GBSBFORYOU-Digital-Gurukul-) | HTML | 2026-11-04 |
-| [Vice-Cloning](https://github.com/ajaysingh132/Vice-Cloning) | HTML | 2026-10-30 |
-| [GBSBFORYOU-Interview-Master-Register](https://github.com/ajaysingh132/GBSBFORYOU-Interview-Master-Register) | HTML | 2026-10-26 |
-| [GBSBFORYOU-LIVE-Control-Dashboard](https://github.com/ajaysingh132/GBSBFORYOU-LIVE-Control-Dashboard) | HTML | 2026-10-25 |
 
 [Browse all public repositories](https://github.com/ajaysingh132?tab=repositories)
 <!-- AUTO-DASHBOARD:END -->
