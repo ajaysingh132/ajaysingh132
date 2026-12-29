@@ -29,7 +29,7 @@ Hello! I work on accessible education, AI-assisted tools, publishing, Indic lang
 > 🔄 This section is refreshed automatically from **public GitHub repositories** using GitHub Actions. Private repositories and unpublished projects are excluded.
 
 <!-- AUTO-DASHBOARD:START -->
-**Public original repositories:** 133  ·  **Updated (UTC):** 2026-12-28 09:57
+**Public original repositories:** 133  ·  **Updated (UTC):** 2026-12-29 09:44
 
 ### Featured projects
 | Project | Description |
@@ -46,7 +46,7 @@ Hello! I work on accessible education, AI-assisted tools, publishing, Indic lang
 ### Recently active repositories
 | Repository | Language | Last push (UTC) |
 | --- | --- | --- |
-| [allnews](https://github.com/ajaysingh132/allnews) | TypeScript | 2026-12-28 |
+| [allnews](https://github.com/ajaysingh132/allnews) | TypeScript | 2026-12-29 |
 | [Tailor-pro360shop](https://github.com/ajaysingh132/Tailor-pro360shop) | HTML | 2026-12-27 |
 | [Tailor-pro360](https://github.com/ajaysingh132/Tailor-pro360) | HTML | 2026-12-19 |
 | [tailorpro360](https://github.com/ajaysingh132/tailorpro360) | HTML | 2026-12-17 |
