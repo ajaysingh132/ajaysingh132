@@ -29,7 +29,7 @@ Hello! I work on accessible education, AI-assisted tools, publishing, Indic lang
 > 🔄 This section is refreshed automatically from **public GitHub repositories** using GitHub Actions. Private repositories and unpublished projects are excluded.
 
 <!-- AUTO-DASHBOARD:START -->
-**Public original repositories:** 133  ·  **Updated (UTC):** 2026-12-30 09:31
+**Public original repositories:** 133  ·  **Updated (UTC):** 2026-12-31 09:35
 
 ### Featured projects
 | Project | Description |
@@ -46,7 +46,8 @@ Hello! I work on accessible education, AI-assisted tools, publishing, Indic lang
 ### Recently active repositories
 | Repository | Language | Last push (UTC) |
 | --- | --- | --- |
-| [allnews](https://github.com/ajaysingh132/allnews) | TypeScript | 2026-12-30 |
+| [Maa-Sharda-General-Market-Place-](https://github.com/ajaysingh132/Maa-Sharda-General-Market-Place-) | HTML | 2026-12-31 |
+| [allnews](https://github.com/ajaysingh132/allnews) | TypeScript | 2026-12-31 |
 | [Tailor-pro360shop](https://github.com/ajaysingh132/Tailor-pro360shop) | HTML | 2026-12-27 |
 | [Tailor-pro360](https://github.com/ajaysingh132/Tailor-pro360) | HTML | 2026-12-19 |
 | [tailorpro360](https://github.com/ajaysingh132/tailorpro360) | HTML | 2026-12-17 |
@@ -60,7 +61,6 @@ Hello! I work on accessible education, AI-assisted tools, publishing, Indic lang
 | [GBSBFORYOU-Universal-AutoPay-Manager](https://github.com/ajaysingh132/GBSBFORYOU-Universal-AutoPay-Manager) | JavaScript | 2026-11-05 |
 | [banjara-census-mission](https://github.com/ajaysingh132/banjara-census-mission) | HTML | 2026-11-04 |
 | [gbsbforyou-publications](https://github.com/ajaysingh132/gbsbforyou-publications) | JavaScript | 2026-11-04 |
-| [GBSBFORYOU-Digital-Gurukul-](https://github.com/ajaysingh132/GBSBFORYOU-Digital-Gurukul-) | HTML | 2026-11-04 |
 
 [Browse all public repositories](https://github.com/ajaysingh132?tab=repositories)
 <!-- AUTO-DASHBOARD:END -->
